@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projects</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='projects-style.css') }}">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('about') }}">About</a></li>
+      <li><a href="{{ url_for('skills') }}">Skills</a></li>
+      <li><a href="{{ url_for('projects') }}" class="active">Projects</a></li>
+      <li><a href="{{ url_for('contact') }}">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <h1>My Projects</h1>
+    <div class="projects">
+      {% for project in projects %}
+        <div class="project-card">
+          <h3>{{ project }}</h3>
+          <p>{{ descriptions[loop.index0] }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</body>
+</html>

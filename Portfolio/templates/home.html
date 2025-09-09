@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - {{ name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='home-style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="/home">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/skills">Skills</a></li>
+            <li><a href="/projects">Projects</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        {% if photo %}
+        <img src="{{ url_for('static', filename='uploads/' + photo) }}" alt="Profile Photo" class="profile-photo">
+        {% endif %}
+        <h1>Hi, I'm {{ name }}</h1>
+        <p class="tagline">Aspiring professional with a passion for technology and innovation.</p>
+    </section>
+
+    <section class="about">
+        <h2>Description</h2>
+        <p>{{ about }}</p>
+    </section>
+</body>
+</html>

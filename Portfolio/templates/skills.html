@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Skills - {{ name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='skills-style.css') }}">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="/home">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/skills" class="active">Skills</a></li>
+            <li><a href="/projects">Projects</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="header">
+            <h1>{{ name }}'s Skills</h1>
+        </div>
+
+        <div class="skills-section">
+            {% if skills %}
+                <ul class="skills-list">
+                    {% for skill in skills.split(',') %}
+                        <li>{{ skill.strip() }}</li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <p>No skills provided.</p>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>

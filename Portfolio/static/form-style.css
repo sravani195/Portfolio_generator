@@ -1,0 +1,103 @@
+/* static/form-style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    padding: 40px;
+    background-color: #f4f4f4;
+}
+
+.form-container {
+    background-color: rgba(255, 255, 255, 0.75); /* Less opaque */
+    max-width: 750px;
+    margin: auto;
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px); /* More blur */
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #333;
+    font-size: 32px;
+    letter-spacing: 0.5px;
+}
+
+form label {
+    display: block;
+    margin-top: 20px;
+    font-weight: 600;
+    color: #444;
+    font-size: 16px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: border-color 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+form textarea {
+    resize: vertical;
+    height: 90px;
+}
+
+button[type="button"] {
+    margin-top: 20px;
+    background-color: #17a2b8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="button"]:hover {
+    background-color: #138496;
+}
+
+.submit-btn-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.submit-btn-container button {
+    padding: 14px 42px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn-container button:hover {
+    background-color: #218838;
+}

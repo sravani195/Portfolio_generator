@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='form-style.css') }}">
+    <script src="{{ url_for('static', filename='form-script.js') }}" defer></script>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Create Your Portfolio</h2>
+        <form method="POST" enctype="multipart/form-data" action="/generate">
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Education:</label>
+            <input type="text" name="education" required>
+
+            <label>Skills:</label>
+            <input type="text" name="skills" required>
+
+            <div id="projects-section">
+                <div class="project-block">
+                    <label for="projectName1">Project 1 Title:</label>
+                    <input type="text" id="projectName1" name="project[]" required>
+
+                    <label for="projectDesc1">Project 1 Description:</label>
+                    <textarea id="projectDesc1" name="description[]" required></textarea>
+                </div>
+            </div>
+
+            <button type="button" onclick="addProject()">+ Add Another Project</button>
+
+            <label>Upload Photo:</label>
+            <input type="file" name="photo" accept="image/*" required>
+
+            <label>Upload Resume (PDF):</label>
+            <input type="file" name="resume" accept=".pdf" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>LinkedIn URL:</label>
+            <input type="url" name="linkedin">
+
+            <label>GitHub URL:</label>
+            <input type="url" name="github">
+
+            <label>Contact Number:</label>
+            <input type="tel" name="contact" required>
+
+            <label>Description:</label>
+            <textarea name="about" required></textarea>
+
+            <div class="submit-btn-container">
+                <button type="submit">Generate Portfolio</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

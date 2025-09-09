@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome | Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='index-style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <div class="welcome-box">
+        <h1>Welcome to Portfolio Builder</h1>
+        <form action="/form" method="get">
+            <button type="submit">Start</button>
+        </form>
+    </div>
+</body>
+</html>
